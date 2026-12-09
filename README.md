@@ -16,9 +16,11 @@ Statistics (Data Analytics) graduate from Thammasat University, seeking a junior
 | [Animal Species Insights (Power BI)](https://github.com/Saamunya/Animal-Species-Insights-PowerBI) | Interactive dashboard |
 
 ## Tech
-**Python:** Pandas, NumPy, scikit-learn, imbalanced-learn, statsmodels, LightGBM, SHAP
-**R · SQL · Power BI · Excel · SPSS**
+
+- **Python:** Pandas, NumPy, scikit-learn, imbalanced-learn, statsmodels, LightGBM, SHAP
+- **Other:** R, SQL, Power BI, Excel, SPSS
 
 ## Contact
-Email: samunyaboonmee@gmail.com
-Resume site: https://saamunya.github.io/interactive-resume/ [keep only once the site is ready]
+
+- Email: samunyaboonmee@gmail.com
+- Resume site: https://saamunya.github.io/interactive-resume/
