@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Samunya Boonmee
 
-<!--
-**Saamunya/Saamunya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics (Data Analytics) graduate from Thammasat University, seeking a junior **Data Analyst / Business Analyst** role. I'm interested in finance, insurance and fintech.
 
-Here are some ideas to get you started:
+## What I work on
+- Classification and predictive modelling (Python, R)
+- Time-series analysis and regression
+- Customer and sales analytics, dashboards (Power BI)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+| Project | What it shows |
+|---|---|
+| [Term Deposit Subscription Prediction](https://github.com/Saamunya/Term-Deposit-Subscription-Prediction) | Random Forest on 45,211 bank-marketing records, leakage control, cost-based threshold tuning |
+| [Insurance Fraud Classification](https://github.com/Saamunya/Insurance-Fraud-Classification) | 10 classifiers compared on 1,000 claims in R |
+| [Impact of Sports Activities on Tourism in Buriram](https://github.com/Saamunya/The-Impact-of-Sports-Activities-on-Tourism-Development-in-Buriram-Province) | Time-series decomposition and regression, presented at a national academic conference |
+| [Animal Species Insights (Power BI)](https://github.com/Saamunya/Animal-Species-Insights-PowerBI) | Interactive dashboard |
+
+## Tech
+**Python:** Pandas, NumPy, scikit-learn, imbalanced-learn, statsmodels, LightGBM, SHAP
+**R · SQL · Power BI · Excel · SPSS**
+
+## Contact
+Email: samunyaboonmee@gmail.com
+Resume site: https://saamunya.github.io/interactive-resume/ [keep only once the site is ready]
